@@ -1,0 +1,7 @@
+TillForge
+Copyright (C) 2026 Idjouola Charbel A.A.
+Licensed under the GNU Affero General Public License, version 3 only (see LICENSE).
+
+At the specification stage, no third-party component is bundled with
+TillForge. A dependency license inventory will be kept in docs/licensing/
+and reviewed before any binary distribution.
